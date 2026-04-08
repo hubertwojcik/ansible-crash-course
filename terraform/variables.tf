@@ -9,3 +9,9 @@ variable "key_name" {
   type        = string
   default     = "ansible-key"
 }
+
+variable "allowed_ip" {
+  description = "IP address allowed to connect via SSH"
+  type        = string
+  sensitive   = true
+}
